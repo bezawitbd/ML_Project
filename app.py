@@ -24,6 +24,9 @@ gesture_model = gesture_bundle["model"]
 label_encoder = gesture_bundle["label_encoder"]
 image_size = gesture_bundle["image_size"]
 
+st.write("Image size:", image_size)
+st.write("Model classes:", gesture_model.classes_)
+st.write("Encoder classes:", label_encoder.classes_)
 energy_model = energy_bundle["model"]
 feature_names = energy_bundle["feature_names"]
 
