@@ -16,13 +16,16 @@ if not os.path.exists("energy_model.pkl"):
         quiet=False
     )
 
-gesture_bundle = joblib.load(GESTURE_MODEL_PATH)
 gesture_bundle = joblib.load("gesture_model.pkl")
 energy_bundle = joblib.load("energy_model.pkl")
 
 gesture_model = gesture_bundle["model"]
 label_encoder = gesture_bundle["label_encoder"]
 image_size = gesture_bundle["image_size"]
+
+energy_model = energy_bundle["model"]
+feature_names = energy_bundle["feature_names"]
+
 
 st.title("Machine Learning Prediction System")
 st.write("Demonstration of Classification and Regression Models")
