@@ -59,8 +59,6 @@ with tab1:
         image_array = image_array.astype("float32") / 255.0
 
         image_array = image_array.reshape(1, -1)
-        st.write("Processed image shape:", image_array.shape)
-        st.write("First 10 pixel values:", image_array[0][:10])
 
         prediction = gesture_model.predict(image_array)
 
