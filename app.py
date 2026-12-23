@@ -19,6 +19,16 @@ if not os.path.exists("energy_model.pkl"):
 gesture_bundle = joblib.load("gesture_model.pkl")
 energy_bundle = joblib.load("energy_model.pkl")
 
+# Inspect the contents of the energy model
+st.write("Energy model type:", type(energy_bundle))
+
+if isinstance(energy_bundle, dict):
+    st.write("Available keys:", list(energy_bundle.keys()))
+else:
+    st.write("The file contains a model object, not a dictionary.")
+
+# Temporarily comment out the next line
+# feature_names = energy_bundle["feature_names"]
 gesture_model = gesture_bundle["model"]
 label_encoder = gesture_bundle["label_encoder"]
 image_size = gesture_bundle["image_size"]
