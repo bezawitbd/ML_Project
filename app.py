@@ -11,7 +11,7 @@ GESTURE_MODEL_PATH = "gesture_model.pkl"
 
 if not os.path.exists("energy_model.pkl"):
     gdown.download(
-        "https://drive.google.com/uc?id=1z4IEuMnmH3QA324dRaJfgzJJnv-LExxb",
+        "https://drive.google.com/uc?id=13gY_1U3YBcvt2_y5XYE-KXPX8vZzvGBu",
         "energy_model.pkl",
         quiet=False
     )
